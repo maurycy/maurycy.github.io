@@ -1,0 +1,4 @@
+Contact: mailto:security@maurycy.com
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: pl, en
+Canonical: https://maurycy.com/.well-known/security.txt
